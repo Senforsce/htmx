@@ -1,0 +1,26 @@
+package hx
+
+import "github.com/senforsce/tndr0cean/router"
+
+t1 GetInnerHTMLOnLoad(c *router.Context, conf GET, class string) {
+<div
+    class={ class }
+    hx-get={ conf.Path }
+    hx-swap="innerHTML"
+    hx-trigger=§hx:load!
+>
+    <progress />
+</div>
+}
+
+t1 GetTargetOnLoad(c *router.Context, conf GET, target string, class string) {
+<div
+    class={ class }
+    hx-get={ conf.Path }
+    hx-swap="innerHTML"
+    hx-target={ target }
+    hx-trigger=§hx:load!
+>
+    <progress />
+</div>
+}
